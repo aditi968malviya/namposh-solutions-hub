@@ -32,7 +32,7 @@ const Header = () => {
     <header className="fixed top-0 left-0 right-0 z-50 glass">
       <div className="container mx-auto px-4 flex items-center justify-between h-16 lg:h-20">
         <Link to="/" className="flex items-center gap-2">
-          <img src={logo} alt="Namposh IT Solutions" className="w-10 h-10 rounded-lg object-contain" />
+          <img src={logo} alt="Namposh IT Solutions" className="w-14 h-14 rounded-lg object-contain" />
           <span className="font-display font-bold text-xl text-foreground">
             Namposh <span className="text-gradient">IT</span>
           </span>

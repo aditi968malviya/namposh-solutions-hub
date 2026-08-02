@@ -1,73 +1,83 @@
-# Welcome to your Lovable project
+# NAMPOSH Solutions Hub
 
-## Project info
+A modern and responsive corporate website developed for **NAMPOSH IT Solutions** to showcase the company's services, portfolio, and business solutions. The website is designed with a clean user interface and provides seamless navigation across multiple pages.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+## Features
 
-## How can I edit this code?
+- Responsive design for desktop, tablet, and mobile devices
+- Home, About, Services, Portfolio, and Contact pages
+- Dedicated service pages for:
+  - Web Development
+  - Mobile App Development
+  - ERP/CRM Solutions
+  - SEO & Digital Marketing
+- Interactive and reusable React components
+- Smooth page navigation using React Router
+- Modern UI built with Tailwind CSS
 
-There are several ways of editing your application.
+## Tech Stack
 
-**Use Lovable**
+- React.js
+- JavaScript
+- Vite
+- Tailwind CSS
+- React Router
+- shadcn/ui
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+## Project Structure
 
-Changes made via Lovable will be committed automatically to this repo.
+```
+src/
+├── components/
+├── pages/
+├── assets/
+├── hooks/
+├── lib/
+└── App.jsx
+```
 
-**Use your preferred IDE**
+## Getting Started
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+### Clone the repository
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+```bash
+git clone https://github.com/aditi968malviya/namposh-solutions-hub.git
+```
 
-Follow these steps:
+### Navigate to the project folder
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+```bash
+cd namposh-solutions-hub
+```
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+### Install dependencies
 
-# Step 3: Install the necessary dependencies.
-npm i
+```bash
+npm install
+```
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+### Run the development server
+
+```bash
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+The application will be available at:
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+```
+http://localhost:8080
+```
 
-**Use GitHub Codespaces**
+## Future Enhancements
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+- Backend integration
+- Dynamic portfolio management
+- Contact form with email functionality
+- Admin dashboard
+- SEO optimization
 
-## What technologies are used for this project?
+## Author
 
-This project is built with:
+**Aditi Malviya**
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+GitHub: https://github.com/aditi968malviya
